@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Grande Circo Digital — O Convite</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Orientation lock overlay -->
+<div id="orientation-lock" aria-hidden="true">
+  <div class="rotate-icon"></div>
+  <p>Gire seu dispositivo para viver o espetáculo.</p>
+</div>
+
+<!-- BOOT SCENE -->
+<section class="scene active" id="scene-boot">
+  <div class="boot-inner" id="boot-trigger" role="button" tabindex="0" aria-label="Toque para iniciar o espetáculo">
+    <div class="ring">🎪</div>
+    <p>Toque para iniciar</p>
+    <p class="boot-hint">o Grande Circo Digital aguarda</p>
+  </div>
+</section>
+
+<!-- CURTAIN SCENE -->
+<section class="scene" id="scene-curtain">
+  <div class="curtain-swag"></div>
+  <div class="curtain-half left"></div>
+  <div class="curtain-half right"></div>
+  <div class="curtain-title">
+    <h1>Grande Circo Digital</h1>
+    <span>a cortina está prestes a se abrir</span>
+  </div>
+</section>
+
+<!-- STAGE SCENE -->
+<section class="scene" id="scene-stage">
+  <div class="stage-bg-wrap">
+    <div class="stage-bg" id="stage-bg"></div>
+    <div class="stage-vignette"></div>
+    <div class="light-sweep">
+      <div class="beam b1"></div>
+      <div class="beam b2"></div>
+      <div class="beam b3"></div>
+    </div>
+    <canvas id="fx-canvas"></canvas>
+  </div>
+
+  <div class="message-wrap" id="message-wrap">
+    <div class="glass-box">
+      <div class="eyebrow">Anúncio do Mestre de Cerimônias</div>
+      <p id="typewriter-text"></p>
+      <div class="invite-block" id="invite-block">
+        <div class="invite-line1">Apenas 6 jogadores.</div>
+        <div class="invite-line2">Cada vaga importa.</div>
+        <a class="enter-btn" id="enter-btn" href="https://chat.whatsapp.com/HlZDRmtt1cwBgjOMVaoz62?s=cl&p=a&ilr=1&amv=2" target="_blank" rel="noopener">
+          🎪 ENTRAR NO ESPETÁCULO
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-credit" id="footer-credit">Criado por Ciel</div>
+</section>
+
+
+<script src="js/main.js"></script>
+</body>
+</html>
